@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cute Calendar Planner 🌷</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Calendar Planner 🌷</h1>
+
+    <p>♡ Plan your days, make your dreams come true ♡</p>
+
+
+    <!-- CALENDAR -->
+
+    <div class="calendar">
+
+        <div class="calendar-header">
+
+            <button onclick="changeMonth(-1)">❮</button>
+
+            <h2 id="monthYear"></h2>
+
+            <button onclick="changeMonth(1)">❯</button>
+
+        </div>
+
+
+        <div class="days">
+
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+
+        </div>
+
+
+        <div class="dates" id="calendarDates"></div>
+
+    </div>
+
+
+
+    <!-- TO DO LIST -->
+
+    <div class="todo">
+
+        <h2>📝 My To-Do List</h2>
+
+        <input
+            type="text"
+            id="todoInput"
+            placeholder="Enter your task..."
+        >
+
+        <button onclick="addTask()">Add Task +</button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+
+
+    <!-- NOTES -->
+
+    <div class="notes">
+
+        <h2>💌 My Notes</h2>
+
+        <textarea
+            id="noteInput"
+            placeholder="Write your thoughts here..."
+        ></textarea>
+
+        <p id="saveMessage">
+            Your notes will be saved automatically ♡
+        </p>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
